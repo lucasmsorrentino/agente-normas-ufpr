@@ -1,0 +1,6 @@
+# O que os testes usam além do agente. O mcp e o httpx sobem o servidor MCP de mentira dos testes.
+-r requirements-agente.txt
+httpx==0.29.0
+mcp==1.30.0
+pytest==9.2.0
+ruff==0.15.7
