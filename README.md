@@ -27,11 +27,11 @@ que cada resposta usou. O nome de uma pessoa, citado na ementa de uma resoluçã
 
 ```mermaid
 flowchart LR
-    pessoa([Pessoa]) --> agente[Agente<br/>LangChain + LangGraph]
+    pessoa([Pessoa]) --> agente["Agente<br/>&nbsp;LangChain e&nbsp;<br/>&nbsp;LangGraph&nbsp;"]
     agente <--> modelo[gemma4:e4b<br/>no Ollama]
     agente <--> memoria[(Memória<br/>SQLite)]
-    agente -- ferramentas próprias, HTTP --> api[API do GraphRAG]
-    agente -- MCP --> mcp[Servidor MCP]
+    agente -- ferramentas próprias, HTTP --> api["&nbsp;API do&nbsp;<br/>&nbsp;GraphRAG&nbsp;"]
+    agente -- MCP --> mcp["&nbsp;Servidor&nbsp;<br/>MCP"]
     api --> banco[(Grafo e vetores<br/>das normas)]
     mcp --> banco
     agente --> guardas[Guardas<br/>CPF e aviso] --> pessoa
